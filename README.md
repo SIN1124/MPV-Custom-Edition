@@ -1,84 +1,72 @@
-# MPV Custom Edition
+MPV Custom Edition
 
-A customized MPV configuration bundle for Windows, combining selected community projects, scripts, and personalized interface modifications into one integrated playback environment.
+<p align="center"> A customized MPV configuration bundle for Windows. <br> Combining community-developed features, scripts, and personalized interface modifications. </p>
 
-## Overview
+<p align="center"> <img src="https://img.shields.io/badge/Platform-Windows-blue?style=flat-square" alt="Platform"> <img src="https://img.shields.io/badge/Player-MPV-green?style=flat-square" alt="Player"> <img src="https://img.shields.io/badge/Version-1.0.0-orange?style=flat-square" alt="Version"> </p>
 
-MPV Custom Edition is a personal configuration project built upon the open-source MPV media player.
+Overview
 
-Rather than developing a media player from scratch, this project integrates and customizes existing community configurations and extensions to provide a more unified interface and convenient playback experience.
+MPV Custom Edition is a personalized MPV configuration project designed to provide a more integrated and convenient playback experience on Windows.
 
-The project is primarily based on MPV-Lazy-Full, with selected features and components adapted from other community projects.
+Built primarily upon MPV-Lazy-Full, this project combines selected configurations, scripts, and features from several community projects, alongside personal modifications to the interface and user experience.
 
-## Features
+Rather than developing a media player from scratch, the goal is to organize and customize existing components into a unified configuration package.
 
-### Customized Context Menu — An integrated right-click menu for convenient access to playback controls and configuration options.
+Features
 
-### Shader Support — Integrated shader-related features and configuration options.
+FeatureDescriptionCustom Context MenuA personalized right-click menu with integrated playback and configuration options.Shader SupportConvenient access to shader-related features and settings.Frame InterpolationIntegrated frame interpolation options.Script IntegrationAdditional scripts that extend MPV's functionality.Playback HistoryPlayback history functionality.Interface CustomizationModified menus, layouts, and interaction elements.Unified ConfigurationA collection of configurations and extensions organized into one package.
 
-### Frame Interpolation — Convenient access to frame interpolation features.
+Screenshots
 
-### Script Integration — Additional MPV scripts to extend the player's functionality.
+Main Interface
 
-### Playback History — Integrated playback history functionality.
+Context Menu
 
-### Interface Customization — Personalized menus, layouts, and interaction elements.
+Configuration Menu
 
-Unified Configuration — A collection of configurations and extensions organized into a single package.
+Download
 
-Features may vary between releases.
+Get the latest version from the Releases page.
 
-## Credits & Acknowledgements
+Installation
 
-This project builds upon the work of several developers in the MPV community. Special thanks to the original authors for their contributions.
+Download all archive parts from the selected release.
 
-Major upstream projects include:
+Place all downloaded parts in the same directory.
 
-MPV-Lazy-Full — gaoxing64
-
-mpv-config — dyphire
-
-mpv_PlayKit — hooke007
-
-Some interface elements, scripts, and functionality are derived from or adapted from these projects and other third-party components.
-
-All original authors retain ownership of their respective work. Please refer to the upstream repositories for their original licenses and copyright notices.
-
-## Download & Installation
-
-Download the latest release from the Releases page.
-
-If the release is distributed as a split 7-Zip archive:
-
-Download all archive parts.
-
-Place all parts in the same directory.
-
-Open the .7z.001 file with 7-Zip.
+Open the .7z.001 file using 7-Zip.
 
 Extract the archive.
 
 Follow the included instructions to complete the setup.
 
-### Important: All archive parts are required for successful extraction.
+Important: All parts of a split archive are required for successful extraction.
 
-## Requirements
+Credits & Acknowledgements
 
-Operating System: Windows
+This project builds upon the work of several talented developers in the MPV community. Special thanks to the original authors for their contributions.
 
-Media Player: MPV
+Upstream Projects
 
-Additional Components: Depends on the scripts and extensions included in the release.
+MPV-Lazy-Full by gaoxing64
 
-## License & Copyright
+mpv-config by dyphire
 
-This project incorporates configurations, scripts, and other components from third-party open-source projects.
+mpv_PlayKit by hooke007
 
-Third-party components remain subject to their respective original licenses and copyright terms.
+Some configurations, scripts, interface elements, and functionality in this project are derived from or adapted from these and other third-party projects.
 
-This project does not claim original authorship of third-party code or assets. Please consult the corresponding upstream repositories for licensing information before redistributing or modifying their components.
+All original authors retain ownership of their respective work. Please refer to the upstream repositories for their original licenses and copyright notices.
 
-## Disclaimer
+License & Copyright
+
+MPV Custom Edition incorporates third-party configurations, scripts, and other components.
+
+Each third-party component remains subject to its respective original license and copyright terms. This project does not claim original authorship of third-party code or assets.
+
+Please review the corresponding upstream licenses before redistributing or modifying any included components.
+
+Disclaimer
 
 MPV Custom Edition is an independently maintained personal configuration project.
 
