@@ -1,15 +1,9 @@
 # MPV Custom Edition
-<p align="center">
-  A customized MPV configuration bundle for Windows.
-  <br>
-  Bringing together community-developed features, scripts, and personalized interface modifications.
-</p>
+<p align="center"> A customized MPV configuration bundle for Windows. <br> Bringing together community-developed features, scripts, and personalized interface modifications. </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Windows-blue?style=flat-square" alt="Platform">
-  <img src="https://img.shields.io/badge/Player-MPV-green?style=flat-square" alt="Player">
-  <img src="https://img.shields.io/badge/Version-1.0.0-orange?style=flat-square" alt="Version">
-</p>
+<p align="center"> <img src="https://img.shields.io/badge/Platform-Windows-blue?style=flat-square" alt="Platform"> <img src="https://img.shields.io/badge/Player-MPV-green?style=flat-square" alt="Player"> <img src="https://img.shields.io/badge/Version-1.0.0-orange?style=flat-square" alt="Version"> </p>
+
+
 
 ## Overview
 
@@ -51,6 +45,20 @@ A collection of configurations and extensions organized into a single package.
 
 Features may vary between releases.
 
+## Screenshots
+
+### Main Interface
+
+![Main Interface](screenshots/main-interface.png)
+
+### Context Menu
+
+![Context Menu](screenshots/context-menu.png)
+
+### Configuration Menu
+
+![Configuration Menu](screenshots/settings-menu.png)
+
 ## Credits & Acknowledgements
 
 This project builds upon the work of several developers in the MPV community. Special thanks to the original authors for their contributions.
@@ -69,17 +77,25 @@ All original authors retain ownership of their respective work. Please refer to 
 
 Download the latest release from the [Releases](../../releases) page.
 
-If the release is distributed as a split 7-Zip archive:
+The release is distributed as a split 7-Zip archive consisting of five parts:
 
-1. Download all archive parts.
+- `MPV-Configuration.7z.001`
+- `MPV-Configuration.7z.002`
+- `MPV-Configuration.7z.003`
+- `MPV-Configuration.7z.004`
+- `MPV-Configuration.7z.005`
+
+### Installation
+
+1. Download all five archive parts.
 2. Place all parts in the same directory.
-3. Open the `.7z.001` file with 7-Zip.
+3. Open `MPV-Configuration.7z.001` with 7-Zip.
 4. Extract the archive.
 5. Follow the included instructions to complete the setup.
 
 ### Important
 
-All archive parts are required for successful extraction.
+All five archive parts are required for successful extraction. Do not rename individual archive parts.
 
 ## Requirements
 
