@@ -93,9 +93,9 @@ All five archive parts are required for successful extraction. Do not rename ind
 
 This project incorporates configurations, scripts, and other components from third-party open-source projects.
 
-Third-party components remain subject to their respective original licenses and copyright terms.
+Third-party components remain subject to their respective original licenses and copyright terms. This project does not claim original authorship of third-party code or assets.
 
-This project does not claim original authorship of third-party code or assets. Please consult the corresponding upstream repositories for licensing information before redistributing or modifying their components.
+The MIT License applies only to original content created for this project. Please consult the corresponding upstream repositories for licensing information before redistributing or modifying third-party components.
 
 ## Disclaimer
 
