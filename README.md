@@ -45,20 +45,6 @@ A collection of configurations and extensions organized into a single package.
 
 Features may vary between releases.
 
-## Screenshots
-
-### Main Interface
-
-![Main Interface](screenshots/main-interface.png)
-
-### Context Menu
-
-![Context Menu](screenshots/context-menu.png)
-
-### Configuration Menu
-
-![Configuration Menu](screenshots/settings-menu.png)
-
 ## Credits & Acknowledgements
 
 This project builds upon the work of several developers in the MPV community. Special thanks to the original authors for their contributions.
